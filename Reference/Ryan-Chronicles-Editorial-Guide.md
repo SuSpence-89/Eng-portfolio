@@ -29,3 +29,11 @@ This document records Spencer's standing decision for his autobiography/engineer
 ## Existing starting stories
 
 Chapter 1 contains the ghost bike and school bus reunion, the English classroom and gnome, Janelle and high school advice, guitar lessons, and Spencer's reflection on a lasting friendship. Those moments are linked from the collection. This is an **ongoing living autobiography** and not a finished chapter.
+
+## Archival conversations as background evidence (November 2026 decision)
+
+- Spencer has supplied historical MSN Messenger chats with Ryan, including a 35-page 2010–2011 conversation transcript. **These conversations are reference material for understanding their natural interaction; do not create a standalone Chronicles piece about discovering or reading a transcript.**
+- **Weave relevant, source-grounded details into existing chronological stories** (for example, natural use of "bro"/"brother," affectionate insults, the blend of joking and sincere support, geeky discussions, their practical advice, and keeping in touch across distance). Let the *story* lead and use the conversations to enrich voices, characterization, period details, and accurate dialogue when appropriate.
+- Treat an archival message as one moment in time, not proof of enduring beliefs or an unchangeable character trait; preserve historical uncertainty and do not merge separate dates or invent scenes. Quotes must be transcribed accurately when used, including distinguishing speaker and context, but long verbatim excerpts are not necessary.
+- The conversations also touch on private, sensitive matters. **Do not publish intimate details, mental-health disclosures, or family/marital difficulties from the archived chat without Spencer's specific editorial approval.** Do not commit full transcripts to this public repository.
+- Work this context into the as-yet-unpublished reading draft and future stories for approval; **no new material gets published to the live site unless Spencer approves it**.
